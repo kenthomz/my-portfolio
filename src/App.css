@@ -1,7 +1,19 @@
 .App {
   text-align: center;
 }
+body, html{
+  overflow-x: hidden;
+}
+body,h1,h2,h3,h4{
+  font-family: 'Poppins', sans-serif;
 
+}
+h1,h2,h3,h4{
+      text-transform: uppercase;
+}
+p{
+  font-family: 'Work Sans', sans-serif;
+}
 .App-logo {
   height: 40vmin;
   pointer-events: none;
