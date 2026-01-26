@@ -51,7 +51,7 @@ function Hero() {
               <h1>{text}</h1>
               <p>I’m Kent, a WordPress Developer with 4+ years of experience building custom, responsive, and optimized WordPress websites.</p>
             <a href="/about" class="btn btn-primary me-3 custom-button-1" role="button">More About Us</a>
-            <a  href={Resume} class="btn btn-light custom-button-2" role="button" target="_blank">Download CV</a>
+            <a  href={Resume} class="btn btn-light custom-button-2" role="button" target="_blank" rel="noreferrer">Download CV</a>
             </div>
           </div>
         </div>
