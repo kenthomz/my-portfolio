@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import './hero.css';
 import 'bootstrap/dist/css/bootstrap.min.css';
 import bgImage from '../assets/newbg.jpg';
+import Resume from '../assets/resumae.pdf';
 import skillsImg from "../assets/kent-profile.jpg";
 
 function Hero() {
@@ -50,7 +51,15 @@ function Hero() {
               <h1>{text}</h1>
               <p>I’m Kent, a WordPress Developer with 4+ years of experience building custom, responsive, and optimized WordPress websites.</p>
             <a href="/about" className="btn btn-primary me-3 custom-button-1" role="button">More About Us</a>
-            <a href="#" className="btn btn-light custom-button-2" role="button">Download CV</a>
+            <a 
+                href={Resume} 
+                className="btn btn-light custom-button-2" 
+                role="button" 
+                target="_blank" 
+                rel="noreferrer"
+              >
+                Download CV
+              </a>
 
             </div>
           </div>
