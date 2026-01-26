@@ -2,7 +2,6 @@ import React, { useEffect, useState } from 'react';
 import './hero.css';
 import 'bootstrap/dist/css/bootstrap.min.css';
 import bgImage from '../assets/newbg.jpg';
-import Resume from '../assets/resumae.pdf';
 import skillsImg from "../assets/kent-profile.jpg";
 
 function Hero() {
